@@ -25,8 +25,22 @@ This project unfolds through a systematic series of papers, fully integrated int
 6. **Literature Survey and Positioning**  
    Situates the argument within the broader history of philosophical theology and explains its originality.
 
-Each section is available as part of the full argument in `full-argument.md`.  
-Figures, bibliography, and optional materials are included in their respective folders.
+## 📚 Project Structure
+
+This project unfolds through a systematic series of papers, fully integrated into this repository.  
+You can find the PDFs in the [`papers/`](papers/) folder:
+
+1. [**1.0 — The Universal Logical Constraint of Reality: Establishing the Axiom of Cosmic Rational Order**](papers/1.0-The%20Universal%20Logical%20Constraint%20of%20Reality_%20Establishing%20the%20Axiom%20of%20Cosmic%20Rational%20Order.pdf)  
+2. [**2.0 — From Logic to Logos: A Transcendental Argument for a Necessary Mind**](papers/2.0-From%20Logic%20to%20Logos_%20A%20Transcendental%20Argument%20for%20a%20Necessary%20Mind.pdf)  
+3. [**3.0 — From Logos to Design: The Intentional Structure of Reality**](papers/3.0-From%20Logos%20to%20Design_%20The%20Intentional%20Structure%20of%20Reality.pdf)  
+4. [**4.0 — Objections and Responses to the Transcendental Argument for a Necessary Mind**](papers/4.0-Objections%20and%20Responses%20to%20the%20Transcendental%20Argument%20for%20a%20Necessary%20Mind.pdf)  
+5. [**5.0 — From Logos to Christ: The Transcendental Completion of the Argument for a Necessary Mind**](papers/5.0-From%20Logos%20to%20Christ_%20The%20Transcendental%20Completion%20of%20the%20Argument%20for%20a%20Necessary%20Mind.pdf)  
+6. [**6.0 — The Transcendental Argument for a Necessary Mind: A Literature Survey and Philosophical Positioning**](papers/6.0-The%20Transcendental%20Argument%20for%20a%20Necessary%20Mind_%20A%20Literature%20Survey%20and%20Philosophical%20Positioning.pdf)
+
+---
+
+Each paper develops a stage of the argument and builds on the previous. Figures, bibliography, and optional materials are included in their respective folders.
+
 
 ---
 
