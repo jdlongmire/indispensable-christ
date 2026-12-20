@@ -1,4 +1,8 @@
-# Christ as Logos: A New Transcendental Argument
+# The Indispensable Christ
+
+Working subtitle: The Necessity of the Christian God Through the Impossibility of the Contrary
+
+Original series title: Christ as Logos: A New Transcendental Argument. The original papers are preserved unchanged in papers/. First research iteration: see work-packages/WP-001/.
 This project develops a rigorous, original transcendental argument demonstrating that the Christian God — specifically Christ as the Logos — is the necessary rational ground of reality.  Beginning with the undeniable universal logical constraint of physical reality, the argument proceeds systematically: establishing the necessity of a personal rational cause, demonstrating the intentional design inherent in reality’s structure, and showing that only the Christian understanding of God satisfies the transcendental conditions required to account for the unity, diversity, intelligibility, and moral disorder of the cosmos.  Integrating insights from philosophy, science, and theology, the project offers a coherent, logically compelling case for Christian theism grounded in the very nature of reality itself.  The repository contains the full paper, supporting materials, and an integrative summary of the argument.
 
 ---
