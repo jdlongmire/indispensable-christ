@@ -99,4 +99,4 @@ The scope predicted two possible mappings, and the work landed on the first, wit
 
 ## Decisions opened by this package
 
-- D-6: Relax the D-2 hedged register for public claims that use C-03 in its revised (conjoined) form only. Recommendation: accept, with the revised wording mandatory wherever the premise is stated publicly.
+- D-6: Relax the D-2 hedged register for public claims that use C-03 in its revised (conjoined) form only. ACCEPTED by JD 2026-12-20, with the revised wording mandatory wherever the premise is stated publicly. Standing wording for the premise in public use: the ground of a contingent, rationally ordered world is a personal mind, possessing intellect and will. The standalone form of C-03 (rational causation alone requires personality) stays under the hedged register and is not claimed.
