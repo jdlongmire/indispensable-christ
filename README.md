@@ -93,8 +93,10 @@ The project culminates in the conclusion that:
 
 If you use or reference this work, please attribute it as follows:
 
-> JD Longmire, *Christ as Logos: A New Transcendental Argument*, GitHub, 2025.  
-> [https://github.com/jdlongmire/Christ-as-Logos--A-New-Transcendental-Argument](https://github.com/jdlongmire/Christ-as-Logos--A-New-Transcendental-Argument)
+> JD Longmire, *The Indispensable Christ: The Necessity of the Christian God Through the Impossibility of the Contrary*, GitHub, 2025.  
+> [https://github.com/jdlongmire/indispensable-christ](https://github.com/jdlongmire/indispensable-christ)
+>
+> The six papers are also published on Zenodo: Paper 1.0, DOI 10.5281/zenodo.25436145; Paper 2.0, DOI 10.5281/zenodo.25436151; Paper 3.0, DOI 10.5281/zenodo.25436153; Paper 4.0, DOI 10.5281/zenodo.25436156; Paper 5.0, DOI 10.5281/zenodo.25436159; Paper 6.0, DOI 10.5281/zenodo.25436162.
 
 
 ---
