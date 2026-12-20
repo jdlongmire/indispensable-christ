@@ -1,4 +1,8 @@
-# Christ as Logos: A New Transcendental Argument
+# The Indispensable Christ
+
+Working subtitle: The Necessity of the Christian God Through the Impossibility of the Contrary
+
+Original series title: Christ as Logos: A New Transcendental Argument. The original papers are preserved unchanged in papers/. First research iteration: see work-packages/WP-001/.
 This project develops a rigorous, original transcendental argument demonstrating that the Christian God — specifically Christ as the Logos — is the necessary rational ground of reality.  Beginning with the undeniable universal logical constraint of physical reality, the argument proceeds systematically: establishing the necessity of a personal rational cause, demonstrating the intentional design inherent in reality’s structure, and showing that only the Christian understanding of God satisfies the transcendental conditions required to account for the unity, diversity, intelligibility, and moral disorder of the cosmos.  Integrating insights from philosophy, science, and theology, the project offers a coherent, logically compelling case for Christian theism grounded in the very nature of reality itself.  The repository contains the full paper, supporting materials, and an integrative summary of the argument.
 
 ---
@@ -89,8 +93,10 @@ The project culminates in the conclusion that:
 
 If you use or reference this work, please attribute it as follows:
 
-> JD Longmire, *Christ as Logos: A New Transcendental Argument*, GitHub, 2025.  
-> [https://github.com/jdlongmire/Christ-as-Logos--A-New-Transcendental-Argument](https://github.com/jdlongmire/Christ-as-Logos--A-New-Transcendental-Argument)
+> JD Longmire, *The Indispensable Christ: The Necessity of the Christian God Through the Impossibility of the Contrary*, GitHub, 2025.  
+> [https://github.com/jdlongmire/indispensable-christ](https://github.com/jdlongmire/indispensable-christ)
+>
+> The six papers are also published on Zenodo: Paper 1.0, DOI 10.5281/zenodo.25436145; Paper 2.0, DOI 10.5281/zenodo.25436151; Paper 3.0, DOI 10.5281/zenodo.25436153; Paper 4.0, DOI 10.5281/zenodo.25436156; Paper 5.0, DOI 10.5281/zenodo.25436159; Paper 6.0, DOI 10.5281/zenodo.25436162.
 
 
 ---
